@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Designing - Al-ameen University</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        
+        .tag-demo {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border-left: 4px solid #3498db;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        
+        th, td {
+            padding: 0.75rem;
+            text-align: center;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        
+        video, audio {
+            width: 100%;
+            margin: 1rem 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        .nav-links li {
+            margin: 0 1rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .code-example {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 4px;
+            margin: 1rem 0;
+            font-family: monospace;
+            overflow-x: auto;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            section {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Web Designing</h1>
+        <p>Al-ameen University - Cybersecurity Engineering </p>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tags">HTML Tags</a></li>
+            <li><a href="#examples">Practical Examples</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <section id="home">
+            <h1>Welcome to Web Design Course</h1>
+            <p>In this course we will learn how to use HTML5 tags to create interactive and attractive web pages.</p>
+            
+            <div class="tag-demo">
+                <h2>Heading Tags</h2>
+                <h1>This is a main heading (H1)</h1>
+                <h2>This is a secondary heading (H2)</h2>
+                <h3>This is a medium heading (H3)</h3>
+                <h4>This is a small heading (H4)</h4>
+                <h5>This is a smaller heading (H5)</h5>
+                <h6>This is the smallest heading (H6)</h6>
+            </div>
+        </section>
+
+        <section id="tags">
+            <h2>Basic HTML Tags</h2>
+            
+            <div class="tag-demo">
+                <h3>Text Formatting Tags</h3>
+                <p>This is normal text with <b>bold text</b> and <i>italic text</i> and <u>underlined text</u>.</p>
+                <p>This is text with <mark>highlighted</mark> and <del>deleted</del> text.</p>
+                <p>This is text with <abbr title="HyperText Markup Language">HTML</abbr> which is an abbreviation.</p>
+            </div>
+            
+            <div class="tag-demo">
+                <h3>List Tags</h3>
+                
+                <h4>Ordered List</h4>
+                <ol>
+                    <li>HTML Language</li>
+                    <li>CSS Language</li>
+                    <li>JavaScript Language</li>
+                    <li>Bootstrap Framework</li>
+                </ol>
+                
+                <h4>Unordered List</h4>
+                <ul>
+                    <li>HTML Language</li>
+                    <li>CSS Language</li>
+                    <li>JavaScript Language</li>
+                    <li>Bootstrap Framework</li>
+                </ul>
+            </div>
+            
+            <div class="tag-demo">
+                <h3>Media Tags</h3>
+                
+                <h4>Image</h4>
+                <img src="https://wallpaperaccess.com/full/385739.jpg" alt="Example Image" width="600" height="300" border="2">
+                
+                <h4>Video</h4>
+                <video controls width="600">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                
+                <h4>Audio</h4>
+                <audio controls>
+                    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            
+            <div class="tag-demo">
+                <h3>Table Tags</h3>
+                <table border="1" width="100%" bgcolor="#f8f9fa">
+                    <tr>
+                        <th>Serial Number</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                    </tr>
+                    <tr>
+                        <td align="center">1</td>
+                        <td align="center">Aboalhasan</td>
+                        <td align="center">Aboalhasan@email.com</td>
+                    </tr>
+                    <tr>
+                        <td align="center">2</td>
+                        <td align="center">Afyaa</td>
+                        <td align="center">Afyaa@email.com</td>
+                    </tr>
+                    <tr>
+                        <td align="center">3</td>
+                        <td align="center">Omar</td>
+                        <td align="center">Omar@email.com</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="tag-demo">
+                <h3>Link Tags</h3>
+                <p>Text link: <a href="https://www.google.com">Go to Google</a></p>
+                <p>Image link: <a href="https://www.youtube.com"><img src="https://via.placeholder.com/100x50" alt="YouTube" width="100" height="50"></a></p>
+            </div>
+            
+            <div class="tag-demo">
+                <h3>Paragraph Tags</h3>
+                
+                <h4>Normal Paragraph</h4>
+                <p>
+                    Web design requires learning the following topics (HTML, CSS, JS and Bootstrap 5). 
+                    You can use any text editor like Brackets to create web pages using the text method.
+                </p>
+                
+                <h4>Preformatted Paragraph</h4>
+                <pre>
+Web design requires learning the following topics
+(HTML, CSS, JS and 
+Bootstrap 5). You can use any text editor 
+like Brackets to create web pages.
+                </pre>
+            </div>
+        </section>
+
+        <section id="examples">
+            <h2>Practical Examples</h2>
+            
+            <div class="tag-demo">
+                <h3>Example of HTML Page Structure</h3>
+                <div class="code-example">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;center&gt;
+        &lt;h1&gt;Hello World!&lt;/h1&gt;
+        &lt;p&gt;This is my first web page.&lt;/p&gt;
+    &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </div>
+            </div>
+            
+            <div class="tag-demo">
+                <h3>Example of Using Tags Together</h3>
+                <div class="code-example">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Web Design Course&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Web Design Course&lt;/h1&gt;
+    &lt;p&gt;In this course we will learn:&lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;b&gt;HTML&lt;/b&gt; - Content structure language&lt;/li&gt;
+        &lt;li&gt;&lt;i&gt;CSS&lt;/i&gt; - Content styling language&lt;/li&gt;
+        &lt;li&gt;&lt;u&gt;JavaScript&lt;/u&gt; - Programming language&lt;/li&gt;
+    &lt;/ol&gt;
+    &lt;table border="1"&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Subject&lt;/th&gt;
+            &lt;th&gt;Hours&lt;/th&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;HTML&lt;/td&gt;
+            &lt;td&gt;20&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>For inquiries about the course, you can contact us via:</p>
+            <ul>
+                <li>Email: <a href="mailto:lapal1238@gmail.com">lapal1238@gmail.com</a></li>
+                <li>Phone: 07730303189</li>
+                <li>Address: Al-ameen University, Cybersecurity Engineering Department</li>
+            </ul>
+            
+        </section>
+    </div>
+
+    <footer>
+        <p>All Rights Reserved &copy; 2023 - Al-ameen University - Cybersecurity Engineering</p>
+        <p>Web Designing - Second Stage</p>
+    </footer>
+</body>
+</html>
